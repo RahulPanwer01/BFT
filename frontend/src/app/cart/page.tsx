@@ -8,7 +8,7 @@ export default function CartPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-8 px-6 py-12">
-      <h1 className="text-5xl font-black uppercase text-ink">Order draft</h1>
+      <h1 className="text-5xl font-black uppercase text-ink">Shopping cart</h1>
       <div className="grid gap-6">
         {items.map((item) => (
           <div key={item.sku} className="grid gap-4 rounded-[2rem] bg-white p-6 shadow-panel md:grid-cols-[1fr,120px,120px,auto] md:items-center">
@@ -30,8 +30,8 @@ export default function CartPage() {
           </div>
         ))}
       </div>
-      <div className="rounded-[2rem] bg-ink p-8 text-sand shadow-panel">
-        <p className="text-sm uppercase tracking-[0.16em] text-brass">Estimated wholesale total</p>
+      <div className="border border-slate-200 bg-[#4A2236] p-8 text-white">
+        <p className="text-sm uppercase tracking-[0.16em] text-orange-200">Estimated total</p>
         <p className="mt-2 text-4xl font-black">${total.toFixed(2)}</p>
       </div>
     </div>

@@ -1,277 +1,277 @@
 [
   {
-    "id": "prod-satin-maxi",
-    "slug": "satin-maxi-dress",
-    "sku": "BFT-DR-1001",
-    "name": "Satin Maxi Dress",
-    "categorySlug": "dresses",
-    "price": 42,
-    "unit": "piece",
-    "shortDescription": "Fluid satin maxi designed for evening edits and occasion capsules.",
-    "description": "A soft-drape satin silhouette with clean lines, boutique-friendly colorways, and size runs tailored for upscale womenswear buyers.",
+    "id": "prod-ba17044",
+    "slug": "energizer-ultimate-lithium-aa4",
+    "sku": "BA-17044",
+    "name": "ENERGIZER ULTIMATE LITHIUM AA(4) [EXP: 2050]",
+    "categorySlug": "batteries",
+    "price": 0,
+    "unit": "case",
+    "shortDescription": "Premium long-life AA lithium battery pack for high-drain electronics.",
+    "description": "Long-lasting lithium AA batteries suited to cameras, smart devices, flashlights, and backup inventory programs for electronics retailers.",
     "attributes": {
-      "Fabric": "Satin blend",
-      "Sizes": "S-XL",
-      "Colorway": "Champagne",
-      "MOQ": "12 pieces"
+      "Brand Name": "Energizer",
+      "Type": "AA - 4 batteries",
+      "Voltage": "1.5 V",
+      "Shelf Life": "Up to 20 years"
     },
     "imageUrls": [
-      "/placeholders/product-beauty.svg"
-    ],
-    "inventory": 86,
-    "featured": true,
-    "clearance": false
-  },
-  {
-    "id": "prod-pleated-set",
-    "slug": "pleated-co-ord-set",
-    "sku": "BFT-WS-1002",
-    "name": "Pleated Co-Ord Set",
-    "categorySlug": "womenswear",
-    "price": 38.5,
-    "unit": "set",
-    "shortDescription": "Textured two-piece set with premium drape and event-ready styling.",
-    "description": "A matching pleated top and trouser set created for modern boutiques looking for polished ready-to-wear assortment depth.",
-    "attributes": {
-      "Fabric": "Pleated poly blend",
-      "Sizes": "S-L",
-      "Pieces Per Pack": "6 sets",
-      "Fit": "Relaxed"
-    },
-    "imageUrls": [
-      "/placeholders/product-housewares.svg"
-    ],
-    "inventory": 64,
-    "featured": true,
-    "clearance": false
-  },
-  {
-    "id": "prod-floral-abaya",
-    "slug": "floral-embroidered-abaya",
-    "sku": "BFT-MW-2001",
-    "name": "Floral Embroidered Abaya",
-    "categorySlug": "modestwear",
-    "price": 54.75,
-    "unit": "piece",
-    "shortDescription": "Statement abaya with tonal embroidery and premium trim details.",
-    "description": "A premium modestwear line featuring elegant embroidery placement, generous sizing, and export-ready finishing.",
-    "attributes": {
-      "Fabric": "Nida",
-      "Sizes": "52-60",
-      "Trim": "Floral embroidery",
-      "MOQ": "8 pieces"
-    },
-    "imageUrls": [
-      "/placeholders/product-oral.svg"
-    ],
-    "inventory": 49,
-    "featured": true,
-    "clearance": false
-  },
-  {
-    "id": "prod-open-abaya",
-    "slug": "open-front-abaya-set",
-    "sku": "BFT-MW-2007",
-    "name": "Open Front Abaya Set",
-    "categorySlug": "modestwear",
-    "price": 59,
-    "unit": "set",
-    "shortDescription": "Three-piece modestwear set with inner dress and matching belt.",
-    "description": "An elevated modestwear program built for festive edits, premium stores, and international resellers seeking higher basket values.",
-    "attributes": {
-      "Fabric": "Premium crepe",
-      "Sizes": "54-60",
-      "Pieces": "3-piece set",
-      "Season": "Year-round"
-    },
-    "imageUrls": [
-      "/placeholders/product-beauty.svg"
-    ],
-    "inventory": 33,
-    "featured": false,
-    "clearance": false
-  },
-  {
-    "id": "prod-structured-tote",
-    "slug": "structured-signature-tote",
-    "sku": "BFT-BG-3003",
-    "name": "Structured Signature Tote",
-    "categorySlug": "totes-crossbody",
-    "price": 29.9,
-    "unit": "piece",
-    "shortDescription": "Structured tote with polished hardware and all-day carry format.",
-    "description": "A merchandising-friendly tote line with neutral colorways, premium look hardware, and retail-ready packaging.",
-    "attributes": {
-      "Material": "Vegan leather",
-      "Colors": "Black, taupe, blush",
-      "Closure": "Zip top",
-      "MOQ": "15 pieces"
-    },
-    "imageUrls": [
-      "/placeholders/product-mints.svg"
+      "https://sanadistributors.com/images/thumbs/0006297_energizer-ultimate-lithium-aa4_550.jpeg"
     ],
     "inventory": 120,
     "featured": true,
     "clearance": false
   },
   {
-    "id": "prod-crossbody-chain",
-    "slug": "chain-strap-crossbody",
-    "sku": "BFT-BG-3006",
-    "name": "Chain Strap Crossbody",
-    "categorySlug": "totes-crossbody",
-    "price": 24.4,
-    "unit": "piece",
-    "shortDescription": "Compact crossbody with statement chain detailing for trend-led displays.",
-    "description": "A lightweight crossbody line intended for impulse accessory zones, gifting edits, and boutique add-on sales.",
+    "id": "prod-ba3012",
+    "slug": "energizer-aa-2-lithium",
+    "sku": "BA-3012",
+    "name": "ENERGIZER ULTIMATE LITHIUM AA(2) [EXP: 2048]",
+    "categorySlug": "batteries",
+    "price": 0,
+    "unit": "case",
+    "shortDescription": "Compact 2-pack lithium AA batteries for high-drain device sales.",
+    "description": "A trusted lithium AA line positioned for convenience, electronics, and household battery replenishment programs.",
     "attributes": {
-      "Material": "PU leather",
-      "Colors": "Ivory, black, emerald",
-      "Strap": "Chain and faux leather",
-      "MOQ": "20 pieces"
+      "Brand Name": "Energizer",
+      "Type": "AA - 2 batteries",
+      "Voltage": "1.5 V",
+      "Shelf Life": "Up to 20 years"
     },
     "imageUrls": [
-      "/placeholders/product-gum.svg"
+      "/placeholders/product-cleaning.svg"
     ],
-    "inventory": 98,
-    "featured": false,
-    "clearance": false
-  },
-  {
-    "id": "prod-pearl-earrings",
-    "slug": "pearl-drop-earrings",
-    "sku": "BFT-JW-4001",
-    "name": "Pearl Drop Earrings",
-    "categorySlug": "fashion-jewelry",
-    "price": 8.75,
-    "unit": "pair",
-    "shortDescription": "Elegant pearl drop line for bridal edits and premium gifting counters.",
-    "description": "A polished fashion-jewelry style designed to anchor occasion merchandising with strong perceived value and easy gifting appeal.",
-    "attributes": {
-      "Finish": "Gold tone",
-      "Stone": "Faux pearl",
-      "Display": "Carded",
-      "MOQ": "36 pairs"
-    },
-    "imageUrls": [
-      "/placeholders/product-snacks.svg"
-    ],
-    "inventory": 210,
+    "inventory": 96,
     "featured": true,
     "clearance": false
   },
   {
-    "id": "prod-layered-necklace",
-    "slug": "layered-medallion-necklace",
-    "sku": "BFT-JW-4010",
-    "name": "Layered Medallion Necklace",
-    "categorySlug": "fashion-jewelry",
-    "price": 11.2,
-    "unit": "piece",
-    "shortDescription": "Layered chain necklace balancing trend detail and accessible price points.",
-    "description": "An everyday statement necklace line aimed at fashion boutiques, online sellers, and curated gifting assortments.",
+    "id": "prod-ba50481",
+    "slug": "energizer-aaa4-industrial",
+    "sku": "BA-50481",
+    "name": "ENERGIZER AAA-4 INDUSTRIAL BATTERY",
+    "categorySlug": "batteries",
+    "price": 10.5,
+    "unit": "case of 6",
+    "shortDescription": "Industrial-grade AAA alkaline batteries sold by inner case.",
+    "description": "A pro-grade Energizer industrial battery line intended for commercial buyers, security gear, flashlights, and steady retail battery turnover.",
     "attributes": {
-      "Finish": "Antique gold",
-      "Length": "Adjustable",
-      "Packaging": "Gift card backing",
-      "MOQ": "24 pieces"
+      "Brand Name": "Energizer",
+      "Pack Size": "4 AAA batteries",
+      "Case Quantity": "6 cards",
+      "Battery Type": "Alkaline"
     },
     "imageUrls": [
-      "/placeholders/product-snacks.svg"
+      "/placeholders/product-cleaning.svg"
     ],
-    "inventory": 134,
-    "featured": false,
-    "clearance": true
-  },
-  {
-    "id": "prod-silk-scarf",
-    "slug": "printed-satin-scarf",
-    "sku": "BFT-SC-5004",
-    "name": "Printed Satin Scarf",
-    "categorySlug": "scarves-shawls",
-    "price": 9.4,
-    "unit": "piece",
-    "shortDescription": "Printed satin scarf with boutique-friendly palette and soft hand feel.",
-    "description": "A versatile scarf program built for gift counters, accessory walls, and modestwear pairing strategies.",
-    "attributes": {
-      "Fabric": "Satin",
-      "Size": "90 x 90 cm",
-      "Print": "Seasonal geometric",
-      "MOQ": "30 pieces"
-    },
-    "imageUrls": [
-      "/placeholders/product-grocery.svg"
-    ],
-    "inventory": 176,
+    "inventory": 88,
     "featured": false,
     "clearance": false
   },
   {
-    "id": "prod-evening-shawl",
-    "slug": "metallic-evening-shawl",
-    "sku": "BFT-SC-5008",
-    "name": "Metallic Evening Shawl",
-    "categorySlug": "scarves-shawls",
-    "price": 13.95,
-    "unit": "piece",
-    "shortDescription": "Light shimmer shawl created for occasionwear and cross-category styling.",
-    "description": "An elegant wrap with subtle metallic thread designed for event boutiques and premium gifting programs.",
+    "id": "prod-ba50482",
+    "slug": "energizer-max-aa36",
+    "sku": "BA-50482",
+    "name": "ENERGIZER MAX AA-36 [EXP: 2039]",
+    "categorySlug": "batteries",
+    "price": 83.94,
+    "unit": "case of 6",
+    "shortDescription": "High-count AA alkaline pack for value-led battery merchandising.",
+    "description": "A shelf-strong multi-pack designed for daily-use electronics, family shoppers, and wholesale battery promotions.",
     "attributes": {
-      "Fabric": "Viscose blend",
-      "Finish": "Metallic weave",
-      "Size": "70 x 180 cm",
-      "MOQ": "18 pieces"
+      "Brand Name": "Energizer",
+      "Pack Size": "36 AA batteries",
+      "Case Quantity": "6 cards",
+      "Shelf Life": "Up to 10 years"
     },
     "imageUrls": [
-      "/placeholders/product-grocery.svg"
+      "/placeholders/product-cleaning.svg"
     ],
-    "inventory": 72,
+    "inventory": 75,
     "featured": true,
     "clearance": false
   },
   {
-    "id": "prod-clearance-dress-lot",
-    "slug": "mixed-dress-clearance-lot",
-    "sku": "BFT-CL-6002",
-    "name": "Mixed Dress Clearance Lot",
-    "categorySlug": "clearance",
-    "price": 17.5,
-    "unit": "piece",
-    "shortDescription": "End-of-line dress assortment for promotional rails and flash-sale campaigns.",
-    "description": "A mixed-style clearance lot offering margin-led pricing on boutique fashion overstock with ready-to-ship assortments.",
+    "id": "prod-ba50186",
+    "slug": "energizer-123-lithium-batt-3v-12pk",
+    "sku": "BA-50186",
+    "name": "ENERGIZER 123 LITHIUM BATTERY 3V 12PCS [EXP: 2035]",
+    "categorySlug": "batteries",
+    "price": 0,
+    "unit": "pack",
+    "shortDescription": "Twelve-pack 3V lithium battery assortment for cameras and security devices.",
+    "description": "A specialty battery option for high-drain electronics, security systems, and photography-focused retailers.",
     "attributes": {
-      "Lot Type": "Mixed dresses",
-      "Size Mix": "Assorted",
-      "Condition": "End-of-line",
-      "Final Sale": "Yes"
+      "Brand Name": "Energizer",
+      "Battery Type": "123 Lithium",
+      "Voltage": "3V",
+      "Pack Size": "12 batteries"
     },
     "imageUrls": [
-      "/placeholders/product-beauty.svg"
+      "/placeholders/product-cleaning.svg"
     ],
-    "inventory": 27,
+    "inventory": 54,
+    "featured": false,
+    "clearance": false
+  },
+  {
+    "id": "prod-ba1519",
+    "slug": "panasonic-aa-4-heavy-duty-15v",
+    "sku": "BA-1519",
+    "name": "PANASONIC AA-4 HEAVY DUTY 1.5V",
+    "categorySlug": "batteries",
+    "price": 0,
+    "unit": "card",
+    "shortDescription": "Budget-friendly heavy-duty AA battery line for everyday retail demand.",
+    "description": "A practical battery option for low-to-medium drain devices and discount-led electronics shelves.",
+    "attributes": {
+      "Brand Name": "Panasonic",
+      "Type": "AA - 4 batteries",
+      "Voltage": "1.5 V",
+      "Battery Type": "Heavy Duty"
+    },
+    "imageUrls": [
+      "https://sanadistributors.com/images/thumbs/0006291_panasonic-aa-4-heavy-duty-15v_550.jpeg"
+    ],
+    "inventory": 133,
+    "featured": true,
+    "clearance": false
+  },
+  {
+    "id": "prod-ha2010",
+    "slug": "travel-size-mouthwash-assorted",
+    "sku": "HB-2010",
+    "name": "TRAVEL SIZE MOUTHWASH ASSORTED",
+    "categorySlug": "health-beauty",
+    "price": 19.95,
+    "unit": "case",
+    "shortDescription": "Travel-format oral care bottles for impulse and convenience channels.",
+    "description": "A compact personal-care assortment designed for travel counters, pharmacies, and front-end health and beauty merchandising.",
+    "attributes": {
+      "Category": "Oral Care",
+      "Format": "Travel size",
+      "Case Quantity": "24 bottles",
+      "Assortment": "Mixed"
+    },
+    "imageUrls": [
+      "/placeholders/product-oral.svg"
+    ],
+    "inventory": 69,
+    "featured": true,
+    "clearance": false
+  },
+  {
+    "id": "prod-cl3018",
+    "slug": "ultra-concentrated-laundry-detergent",
+    "sku": "CL-3018",
+    "name": "ULTRA CONCENTRATED LAUNDRY DETERGENT",
+    "categorySlug": "laundry",
+    "price": 22.5,
+    "unit": "case",
+    "shortDescription": "Household laundry detergent case pack for grocery and discount channels.",
+    "description": "A replenishment-friendly detergent line intended for housewares, discount stores, and community retail operators.",
+    "attributes": {
+      "Category": "Laundry",
+      "Format": "Liquid detergent",
+      "Case Quantity": "8 bottles",
+      "Scent": "Fresh"
+    },
+    "imageUrls": [
+      "/placeholders/product-cleaning.svg"
+    ],
+    "inventory": 58,
     "featured": false,
     "clearance": true
   },
   {
-    "id": "prod-clearance-bag-bundle",
-    "slug": "accessory-bundle-closeout",
-    "sku": "BFT-CL-6010",
-    "name": "Accessory Bundle Closeout",
-    "categorySlug": "clearance",
-    "price": 12.9,
-    "unit": "piece",
-    "shortDescription": "Mixed handbag and accessory bundle for outlet-style retail formats.",
-    "description": "A closeout accessory assortment designed for value-led stores, livestream sellers, and promo pricing events.",
+    "id": "prod-kn4102",
+    "slug": "foil-containers-with-lids",
+    "sku": "KN-4102",
+    "name": "FOIL CONTAINERS WITH LIDS",
+    "categorySlug": "kitchen-supplies",
+    "price": 18.3,
+    "unit": "case",
+    "shortDescription": "Takeout-ready foil containers with lid sets for foodservice supply.",
+    "description": "A staple kitchen-supplies line for delis, catering operators, and household storage promotions.",
     "attributes": {
-      "Lot Type": "Bags and small accessories",
-      "Assortment": "Mixed colors",
-      "Condition": "Closeout",
-      "Final Sale": "Yes"
+      "Material": "Aluminum",
+      "Includes": "Lids",
+      "Case Quantity": "25 packs",
+      "Use": "Food storage"
+    },
+    "imageUrls": [
+      "/placeholders/product-housewares.svg"
+    ],
+    "inventory": 102,
+    "featured": true,
+    "clearance": false
+  },
+  {
+    "id": "prod-cn1209",
+    "slug": "mint-roll-display-pack",
+    "sku": "CN-1209",
+    "name": "MINT ROLL DISPLAY PACK",
+    "categorySlug": "gum-mints",
+    "price": 14.99,
+    "unit": "tray",
+    "shortDescription": "Checkout-friendly mint rolls sold in display-ready trays.",
+    "description": "An impulse confectionary line suited to convenience stores, front counters, and compact checkout merchandising.",
+    "attributes": {
+      "Category": "Gum & Mints",
+      "Display": "Counter tray",
+      "Pack Size": "30 rolls",
+      "Flavor": "Mint"
     },
     "imageUrls": [
       "/placeholders/product-mints.svg"
     ],
-    "inventory": 41,
+    "inventory": 118,
+    "featured": true,
+    "clearance": false
+  },
+  {
+    "id": "prod-sm2204",
+    "slug": "classic-pocket-lighter-50ct",
+    "sku": "SM-2204",
+    "name": "CLASSIC POCKET LIGHTER 50CT",
+    "categorySlug": "lighters-smoking",
+    "price": 26.8,
+    "unit": "display",
+    "shortDescription": "Assorted pocket lighters in a retail-ready display format.",
+    "description": "A fast-turn smoking accessory line built for convenience retail, front-counter displays, and value-led add-on sales.",
+    "attributes": {
+      "Category": "Lighters",
+      "Display Count": "50",
+      "Color Mix": "Assorted",
+      "Fuel Type": "Butane"
+    },
+    "imageUrls": [
+      "/placeholders/product-gum.svg"
+    ],
+    "inventory": 87,
+    "featured": false,
+    "clearance": false
+  },
+  {
+    "id": "prod-cl6001",
+    "slug": "assorted-overstock-mix-lot",
+    "sku": "CR-6001",
+    "name": "ASSORTED OVERSTOCK MIX LOT",
+    "categorySlug": "clearance",
+    "price": 9.95,
+    "unit": "lot",
+    "shortDescription": "Mixed closeout merchandise prepared for value-first wholesale buyers.",
+    "description": "A rotating overstock lot for closeout stores and discount operators looking for opportunistic margin buys.",
+    "attributes": {
+      "Category": "Clearance",
+      "Condition": "Overstock",
+      "Assortment": "Mixed general merchandise",
+      "Final Sale": "Yes"
+    },
+    "imageUrls": [
+      "/placeholders/product-snacks.svg"
+    ],
+    "inventory": 31,
     "featured": false,
     "clearance": true
   }

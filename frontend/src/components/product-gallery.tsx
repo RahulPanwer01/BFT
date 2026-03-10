@@ -7,7 +7,7 @@ export function ProductGallery({ images, alt }: { images: string[]; alt: string 
 
   return (
     <div className="space-y-4">
-      <div className="rounded-[2rem] bg-white p-8 shadow-panel">
+      <div className="border border-slate-200 bg-white p-8">
         <img src={active} alt={alt} className="mx-auto h-[26rem] w-full object-contain" />
       </div>
       <div className="flex gap-3">
@@ -16,7 +16,7 @@ export function ProductGallery({ images, alt }: { images: string[]; alt: string 
             type="button"
             key={image}
             onClick={() => setActive(image)}
-            className={`rounded-[1.25rem] border p-3 ${active === image ? "border-ink bg-sand" : "border-slate-200 bg-white"}`}
+            className={`border p-3 ${active === image ? "border-[#4A2236] bg-slate-50" : "border-slate-200 bg-white"}`}
           >
             <img src={image} alt={alt} className="h-16 w-16 object-contain" />
           </button>

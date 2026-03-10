@@ -8,13 +8,13 @@ const config: Config = {
     extend: {
       colors: {
         ink: "#23151E",
-        sand: "#FFF7F8",
+        sand: "#F6F6F6",
         brass: "#D4A53A",
-        teal: "#B24774",
+        teal: "#4A2236",
         rose: "#6F294A"
       },
       boxShadow: {
-        panel: "0 18px 60px rgba(111, 41, 74, 0.14)"
+        panel: "0 12px 36px rgba(35, 21, 30, 0.08)"
       }
     }
   },

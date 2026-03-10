@@ -8,10 +8,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: buildTitle(),
-  description: "Butterfly Fashion Trading is a wholesale fashion platform for dresses, modestwear, bags, jewelry, scarves, and clearance buys.",
+  description: "Butterfly Fashion Trading is a wholesale ecommerce platform with dense category navigation, general merchandise, batteries, beauty, kitchen supplies, and clearance products.",
   openGraph: {
     title: siteName,
-    description: "Butterfly Fashion Trading is a wholesale fashion platform for dresses, modestwear, bags, jewelry, scarves, and clearance buys.",
+    description: "Butterfly Fashion Trading is a wholesale ecommerce platform with dense category navigation, general merchandise, batteries, beauty, kitchen supplies, and clearance products.",
     type: "website"
   }
 };

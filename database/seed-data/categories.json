@@ -1,74 +1,119 @@
 [
   {
-    "id": "cat-womenswear",
-    "name": "Womenswear",
-    "slug": "womenswear",
+    "id": "cat-clearance",
+    "name": "CLEARANCE",
+    "slug": "clearance",
     "parentSlug": null,
-    "description": "Contemporary dresses, coordinated sets, tops, and occasion-led silhouettes built for boutique and marketplace buyers.",
+    "description": "Closeout lots, promotional overstock, and fast-turn case deals across everyday retail essentials.",
     "featured": true,
-    "heroImage": "/placeholders/category-beauty.svg"
+    "heroImage": "/placeholders/category-clearance.svg"
   },
   {
-    "id": "cat-modestwear",
-    "name": "Modestwear",
-    "slug": "modestwear",
+    "id": "cat-electronics",
+    "name": "ELECTRONICS",
+    "slug": "electronics",
     "parentSlug": null,
-    "description": "Flowing abayas, layering essentials, and elevated modest-fashion capsules for regional and export trade.",
+    "description": "Batteries, media accessories, cables, small appliances, and everyday electrical goods for wholesale buyers.",
+    "featured": true,
+    "heroImage": "/placeholders/category-cleaning.svg"
+  },
+  {
+    "id": "cat-kitchen",
+    "name": "KITCHEN SUPPLIES",
+    "slug": "kitchen-supplies",
+    "parentSlug": null,
+    "description": "Disposable foodservice goods, household kitchen tools, storage, and prep-driven shelf items.",
     "featured": true,
     "heroImage": "/placeholders/category-housewares.svg"
   },
   {
-    "id": "cat-bags",
-    "name": "Bags & Accessories",
-    "slug": "bags-accessories",
+    "id": "cat-health",
+    "name": "HEALTH & BEAUTY",
+    "slug": "health-beauty",
     "parentSlug": null,
-    "description": "Handbags, crossbody lines, belts, and gifting accessories curated for fast-turn retail floors.",
+    "description": "Personal care, oral care, grooming, and wellness lines suited to neighborhood retail and value stores.",
     "featured": true,
-    "heroImage": "/placeholders/category-candy.svg"
+    "heroImage": "/placeholders/category-beauty.svg"
   },
   {
-    "id": "cat-jewelry",
-    "name": "Fashion Jewelry",
-    "slug": "fashion-jewelry",
+    "id": "cat-cleaning",
+    "name": "CLEANING SUPPLIES",
+    "slug": "cleaning-supplies",
     "parentSlug": null,
-    "description": "Layered gold-tone sets, statement earrings, and occasion pieces with strong merchandising appeal.",
+    "description": "Laundry, janitorial, and household cleaning products with replenishment-friendly case pricing.",
     "featured": false,
-    "heroImage": "/placeholders/category-clearance.svg"
+    "heroImage": "/placeholders/category-cleaning.svg"
   },
   {
-    "id": "cat-scarves",
-    "name": "Scarves & Shawls",
-    "slug": "scarves-shawls",
+    "id": "cat-hardware",
+    "name": "HARDWARE",
+    "slug": "hardware",
     "parentSlug": null,
-    "description": "Printed scarves, evening wraps, and lightweight shawls sized for display walls and cross-sell programs.",
+    "description": "Utility household items, repair needs, and everyday hardware lines for independent retail channels.",
     "featured": false,
     "heroImage": "/placeholders/category-grocery.svg"
   },
   {
-    "id": "cat-clearance",
-    "name": "Clearance",
-    "slug": "clearance",
+    "id": "cat-confectionary",
+    "name": "CONFECTIONARY",
+    "slug": "confectionary",
     "parentSlug": null,
-    "description": "End-of-line fashion buys, mixed lots, and promotional bundles for margin-led inventory moves.",
-    "featured": true,
-    "heroImage": "/placeholders/category-clearance.svg"
-  },
-  {
-    "id": "cat-dresses",
-    "name": "Dresses",
-    "slug": "dresses",
-    "parentSlug": "womenswear",
-    "description": "Day-to-night dresses in trend-driven color palettes and boutique-friendly size runs.",
-    "featured": false,
-    "heroImage": "/placeholders/category-beauty.svg"
-  },
-  {
-    "id": "cat-totes",
-    "name": "Totes & Crossbody",
-    "slug": "totes-crossbody",
-    "parentSlug": "bags-accessories",
-    "description": "Structured totes and compact crossbody bags suited to layered retail merchandising.",
+    "description": "Checkout-driven candy, mints, gum, and novelty sweets for convenience-led merchandising.",
     "featured": false,
     "heroImage": "/placeholders/category-candy.svg"
+  },
+  {
+    "id": "cat-smoking",
+    "name": "LIGHTERS / SMOKING",
+    "slug": "lighters-smoking",
+    "parentSlug": null,
+    "description": "Lighters, smoking accessories, and related add-on goods with strong front-counter sell-through.",
+    "featured": false,
+    "heroImage": "/placeholders/category-candy.svg"
+  },
+  {
+    "id": "cat-batteries",
+    "name": "Batteries",
+    "slug": "batteries",
+    "parentSlug": "electronics",
+    "description": "AA, AAA, lithium, and specialty batteries from major consumer brands.",
+    "featured": false,
+    "heroImage": "/placeholders/category-cleaning.svg"
+  },
+  {
+    "id": "cat-button-batteries",
+    "name": "Button Batteries",
+    "slug": "button-batteries",
+    "parentSlug": "electronics",
+    "description": "Coin-cell batteries for watches, calculators, hearing devices, and small electronics.",
+    "featured": false,
+    "heroImage": "/placeholders/category-cleaning.svg"
+  },
+  {
+    "id": "cat-small-appliances",
+    "name": "Small Appliances",
+    "slug": "small-appliances",
+    "parentSlug": "electronics",
+    "description": "Compact countertop and personal-use appliances built for value-conscious retail distribution.",
+    "featured": false,
+    "heroImage": "/placeholders/category-housewares.svg"
+  },
+  {
+    "id": "cat-gum-mints",
+    "name": "Gum & Mints",
+    "slug": "gum-mints",
+    "parentSlug": "confectionary",
+    "description": "Pocket mints, gum canisters, and impulse candy programs.",
+    "featured": false,
+    "heroImage": "/placeholders/category-candy.svg"
+  },
+  {
+    "id": "cat-laundry",
+    "name": "Laundry",
+    "slug": "laundry",
+    "parentSlug": "cleaning-supplies",
+    "description": "Detergents, laundry additives, and household wash-day staples.",
+    "featured": false,
+    "heroImage": "/placeholders/category-cleaning.svg"
   }
 ]

@@ -1,35 +1,35 @@
 const categories = [
   {
-    id: "cat-womenswear",
-    name: "Womenswear",
+    id: "cat-electronics",
+    name: "ELECTRONICS",
     parentSlug: null,
-    description: "Contemporary dresses, sets, and boutique-ready apparel."
+    description: "Batteries, accessories, and electrical convenience goods."
   },
   {
-    id: "cat-modestwear",
-    name: "Modestwear",
+    id: "cat-kitchen",
+    name: "KITCHEN SUPPLIES",
     parentSlug: null,
-    description: "Premium abayas and modest-fashion assortments."
+    description: "Kitchen, storage, and foodservice essentials."
   },
   {
-    id: "cat-bags",
-    name: "Bags & Accessories",
+    id: "cat-health",
+    name: "HEALTH & BEAUTY",
     parentSlug: null,
-    description: "Handbags, crossbody lines, belts, and gifting accessories."
+    description: "Personal care and wellness products."
   },
   {
     id: "cat-clearance",
     name: "Clearance",
     parentSlug: null,
-    description: "Short-run overstock and opportunistic case deals."
+    description: "Mixed lots and overstock buys."
   }
 ];
 
 const products = [
-  { id: "prod-satin-maxi", sku: "BFT-DR-1001", name: "Satin Maxi Dress", price: 42, inventory: 86 },
-  { id: "prod-floral-abaya", sku: "BFT-MW-2001", name: "Floral Embroidered Abaya", price: 54.75, inventory: 49 },
-  { id: "prod-structured-tote", sku: "BFT-BG-3003", name: "Structured Signature Tote", price: 29.9, inventory: 120 },
-  { id: "prod-pearl-earrings", sku: "BFT-JW-4001", name: "Pearl Drop Earrings", price: 8.75, inventory: 210 }
+  { id: "prod-ba17044", sku: "BA-17044", name: "ENERGIZER ULTIMATE LITHIUM AA(4) [EXP: 2050]", price: 0, inventory: 120 },
+  { id: "prod-ba1519", sku: "BA-1519", name: "PANASONIC AA-4 HEAVY DUTY 1.5V", price: 0, inventory: 133 },
+  { id: "prod-ha2010", sku: "HB-2010", name: "TRAVEL SIZE MOUTHWASH ASSORTED", price: 19.95, inventory: 69 },
+  { id: "prod-kn4102", sku: "KN-4102", name: "FOIL CONTAINERS WITH LIDS", price: 18.3, inventory: 102 }
 ];
 
 export function getAdminCategories() {
