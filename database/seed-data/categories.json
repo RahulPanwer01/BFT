@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cat-womenswear",
+    "name": "Womenswear",
+    "slug": "womenswear",
+    "parentSlug": null,
+    "description": "Contemporary dresses, coordinated sets, tops, and occasion-led silhouettes built for boutique and marketplace buyers.",
+    "featured": true,
+    "heroImage": "/placeholders/category-beauty.svg"
+  },
+  {
+    "id": "cat-modestwear",
+    "name": "Modestwear",
+    "slug": "modestwear",
+    "parentSlug": null,
+    "description": "Flowing abayas, layering essentials, and elevated modest-fashion capsules for regional and export trade.",
+    "featured": true,
+    "heroImage": "/placeholders/category-housewares.svg"
+  },
+  {
+    "id": "cat-bags",
+    "name": "Bags & Accessories",
+    "slug": "bags-accessories",
+    "parentSlug": null,
+    "description": "Handbags, crossbody lines, belts, and gifting accessories curated for fast-turn retail floors.",
+    "featured": true,
+    "heroImage": "/placeholders/category-candy.svg"
+  },
+  {
+    "id": "cat-jewelry",
+    "name": "Fashion Jewelry",
+    "slug": "fashion-jewelry",
+    "parentSlug": null,
+    "description": "Layered gold-tone sets, statement earrings, and occasion pieces with strong merchandising appeal.",
+    "featured": false,
+    "heroImage": "/placeholders/category-clearance.svg"
+  },
+  {
+    "id": "cat-scarves",
+    "name": "Scarves & Shawls",
+    "slug": "scarves-shawls",
+    "parentSlug": null,
+    "description": "Printed scarves, evening wraps, and lightweight shawls sized for display walls and cross-sell programs.",
+    "featured": false,
+    "heroImage": "/placeholders/category-grocery.svg"
+  },
+  {
+    "id": "cat-clearance",
+    "name": "Clearance",
+    "slug": "clearance",
+    "parentSlug": null,
+    "description": "End-of-line fashion buys, mixed lots, and promotional bundles for margin-led inventory moves.",
+    "featured": true,
+    "heroImage": "/placeholders/category-clearance.svg"
+  },
+  {
+    "id": "cat-dresses",
+    "name": "Dresses",
+    "slug": "dresses",
+    "parentSlug": "womenswear",
+    "description": "Day-to-night dresses in trend-driven color palettes and boutique-friendly size runs.",
+    "featured": false,
+    "heroImage": "/placeholders/category-beauty.svg"
+  },
+  {
+    "id": "cat-totes",
+    "name": "Totes & Crossbody",
+    "slug": "totes-crossbody",
+    "parentSlug": "bags-accessories",
+    "description": "Structured totes and compact crossbody bags suited to layered retail merchandising.",
+    "featured": false,
+    "heroImage": "/placeholders/category-candy.svg"
+  }
+]

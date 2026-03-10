@@ -1,0 +1,88 @@
+{
+  "navigation": [
+    {
+      "label": "Collections",
+      "href": "/categories",
+      "children": [
+        {
+          "label": "Womenswear",
+          "href": "/category/womenswear"
+        },
+        {
+          "label": "Modestwear",
+          "href": "/category/modestwear"
+        },
+        {
+          "label": "Bags & Accessories",
+          "href": "/category/bags-accessories"
+        },
+        {
+          "label": "Fashion Jewelry",
+          "href": "/category/fashion-jewelry"
+        },
+        {
+          "label": "Scarves & Shawls",
+          "href": "/category/scarves-shawls"
+        },
+        {
+          "label": "Clearance",
+          "href": "/clearance"
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "New Arrivals",
+      "href": "/categories"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "homeSections": [
+    {
+      "id": "hero-primary",
+      "type": "hero",
+      "title": "Butterfly Fashion Trading connects trend-led inventory with serious retail buyers",
+      "subtitle": "Wholesale fashion programs across dresses, modestwear, handbags, scarves, and occasion accessories with replenishment-ready stock depth.",
+      "ctaLabel": "Explore Collections",
+      "ctaHref": "/categories",
+      "image": "/placeholders/hero-distribution.svg"
+    },
+    {
+      "id": "banner-clearance",
+      "type": "banner",
+      "title": "Fashion closeouts and promotional bundles",
+      "subtitle": "Move margin-led accessory lots, end-of-line apparel, and event-driven markdown inventory with speed.",
+      "ctaLabel": "Shop Clearance",
+      "ctaHref": "/clearance",
+      "image": "/placeholders/banner-clearance.svg"
+    },
+    {
+      "id": "featured-categories",
+      "type": "featuredCategories",
+      "title": "Shop by collection"
+    },
+    {
+      "id": "featured-products",
+      "type": "featuredProducts",
+      "title": "Best-selling wholesale fashion"
+    },
+    {
+      "id": "value-strip",
+      "type": "valueStrip",
+      "title": "Fast sampling, export-ready assortments, and curated fashion replenishment"
+    }
+  ],
+  "contactDetails": {
+    "companyName": "Butterfly Fashion Trading",
+    "phone": "+1 (212) 555-0147",
+    "email": "sales@butterflyfashiontrading.com",
+    "address": "240 West 37th Street, New York, NY 10018",
+    "hours": "Mon-Fri 9:00 AM - 6:00 PM"
+  }
+}

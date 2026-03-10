@@ -1,0 +1,23 @@
+{
+  "name": "butterfly-fashion-trading",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "crawler",
+    "frontend",
+    "backend",
+    "admin"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\" \"npm run dev -w admin\"",
+    "build": "npm run build -w backend && npm run build -w frontend && npm run build -w admin",
+    "lint": "npm run lint -w backend && npm run lint -w frontend && npm run lint -w admin",
+    "seed": "npm run seed -w backend",
+    "crawl": "npm run crawl -w crawler",
+    "extract": "npm run extract -w crawler",
+    "import:products": "npm run import:products -w backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

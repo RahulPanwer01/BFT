@@ -1,0 +1,22 @@
+{
+  "name": "crawler",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "crawl": "tsx src/index.ts crawl",
+    "extract": "tsx src/index.ts extract",
+    "images": "tsx src/index.ts images"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "playwright": "^1.52.0",
+    "sharp": "^0.34.1",
+    "slugify": "^1.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "source": "https://sanadistributors.com",
+  "analyzedAt": "2026-03-10",
+  "platformInference": "nopCommerce-style wholesale storefront",
+  "observedPatterns": {
+    "headerUtilities": [
+      "search",
+      "register",
+      "login",
+      "wishlist",
+      "cart"
+    ],
+    "catalogControls": [
+      "sort",
+      "view-mode",
+      "page-size",
+      "pagination"
+    ],
+    "pageTypes": [
+      "homepage",
+      "category listing",
+      "subcategory listing",
+      "product detail",
+      "information pages",
+      "contact page",
+      "auth pages",
+      "shopping cart"
+    ],
+    "layout": {
+      "desktop": "left sidebar category tree with main content area",
+      "mobile": "stacked catalog and utility navigation"
+    }
+  }
+}
